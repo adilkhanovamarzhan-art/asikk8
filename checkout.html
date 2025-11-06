@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ensulu Beauty – Delivery Information</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+
+<header class="border-bottom bg-cream position-sticky top-0 z-3">
+  <div class="container d-flex align-items-center justify-content-between py-2">
+    <a href="index.html" class="logo d-flex align-items-center gap-2 text-decoration-none">
+      <span class="logo-mark"></span>
+      <span class="fw-bold text-dark">Ensulu Beauty</span>
+    </a>
+    <nav class="d-none d-md-flex gap-4">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="products.html">Products</a>
+      <a class="nav-link" href="categories.html">Category</a>
+      <a class="nav-link" href="cart.html">Cart</a>
+      <a class="nav-link" href="checkout.html">Delivery</a>
+      <a class="nav-link" href="favorites.html">Favorites</a>
+
+    </nav>
+    <button class="btn btn-outline-dark d-md-none" id="menuToggle" aria-label="menu">Menu</button>
+  </div>
+  <div class="mobile-menu d-md-none" id="mobileMenu" hidden>
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="products.html">Products</a>
+    <a class="nav-link" href="categories.html">Category</a>
+    <a class="nav-link" href="cart.html">Cart</a>
+    <a class="nav-link" href="checkout.html">Delivary</a>
+    <a class="nav-link" href="favorites.html">Favorites</a>
+  </div>
+</header>
+
+<main class="container py-4">
+  <h1 class="section-title">Delivery Information</h1>
+  <form class="row g-3 mt-2 needs-validation" novalidate>
+    <div class="col-12 col-md-6">
+      <label for="fullName" class="form-label">Full Name</label>
+      <input type="text" class="form-control" id="fullName" placeholder="Aruzhan Serik" required>
+      <div class="invalid-feedback">Please enter your name.</div>
+    </div>
+    <div class="col-12 col-md-6">
+      <label for="phone" class="form-label">Phone Number</label>
+      <input type="tel" class="form-control" id="phone" placeholder="+7 701 234 5678" required>
+      <div class="invalid-feedback">Phone is required.</div>
+    </div>
+    <div class="col-12 col-md-6">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+      <div class="invalid-feedback">Valid email required.</div>
+    </div>
+    <div class="col-12">
+      <label for="address" class="form-label">Address</label>
+      <input type="text" class="form-control" id="address" placeholder="Street, building, apartment" required>
+      <div class="invalid-feedback">Address is required.</div>
+    </div>
+    <div class="col-12 col-md-6">
+      <label for="postal" class="form-label">Postal Code</label>
+      <input type="text" class="form-control" id="postal" placeholder="010000" required>
+      <div class="invalid-feedback">Postal code required.</div>
+    </div>
+    <div class="col-12">
+      <button class="btn btn-primary px-5 rounded-5" type="submit">Confirm</button>
+    </div>
+  </form>
+</main>
+
+<footer class="bg-cream mt-5 py-4 border-top">
+  <div class="container d-grid gap-3 gap-md-5" style="grid-template-columns: 1fr;">
+    <div class="row g-4">
+      <div class="col-md">
+        <h5 class="section-title">Contact</h5>
+        <p class="mb-1">Phone: +77017173434</p>
+        <p>Email: ensulukz@gmail.com</p>
+      </div>
+      <div class="col-md">
+        <h5 class="section-title">Social Media</h5>
+        <a href="#" class="me-3">Instagram</a>
+        <a href="#" class="me-3">TikTok</a>
+        <a href="#">Telegram</a>
+      </div>
+      <div class="col-md">
+        <h5 class="section-title">Location</h5>
+        <p>Astana, Kazakhstan</p>
+      </div>
+    </div>
+    <p class="small text-center m-0">&copy; 2025 Ensulu Beauty. All rights reserved.</p>
+  </div>
+
+  <!-- Scroll to top -->
+  <a href="#" class="back-to-top" id="backTop" title="Back to top" aria-label="Back to top">↑</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
